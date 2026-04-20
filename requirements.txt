@@ -1,0 +1,8 @@
+flask
+flask-cors
+opencv-python-headless
+mediapipe
+ultralytics
+fpdf
+python-dotenv
+json-repair

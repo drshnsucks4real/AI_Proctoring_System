@@ -1,0 +1,62 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", "Helvetica Neue", Arial, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+:root {
+  --bg: #0f172a;
+  --surface: #1e293b;
+  --border: #334155;
+  --accent: #38bdf8;
+  --text: #f1f7fe;
+  --text-dim: #94a3b8;
+  --danger: #f43f5e;
+  --warning: #fbbf24;
+  --success: #10b981;
+}
+
+@layer base {
+  body {
+    @apply bg-[var(--bg)] text-[var(--text)] antialiased;
+    margin: 0;
+    padding: 0;
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-dim);
+}
+
+.card {
+  @apply bg-[var(--surface)] border border-[var(--border)] rounded-xl p-4 transition-all;
+}
+
+.btn {
+  @apply px-4 py-2 rounded-lg font-semibold cursor-pointer flex items-center gap-2 transition-all active:scale-95 disabled:opacity-50 disabled:cursor-not-allowed;
+}
+
+.btn-primary {
+  @apply bg-[var(--accent)] text-[var(--bg)] hover:brightness-110;
+}
+
+.btn-outline {
+  @apply bg-transparent border border-[var(--border)] text-[var(--text)] hover:bg-[var(--border)];
+}
+

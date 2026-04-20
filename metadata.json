@@ -1,0 +1,12 @@
+{
+  "name": "Sentinel AI: Python-Powered Proctoring",
+  "description": "An advanced Python/Flask proctoring system with React frontend, featuring computer vision behavioral analysis and automated PDF reporting.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "Python Backend",
+    "Computer Vision",
+    "Real-time Monitoring"
+  ]
+}
